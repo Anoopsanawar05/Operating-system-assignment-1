@@ -38,4 +38,4 @@ python process_management.py
 - `output.txt` - Sample output from running the tasks
 - `OS_Lab_Assignment 1.docx` - Assignment document
 - `report.pdf` - Lab report
-- Screenshots: Various output captures# OS_Lab_Assignment_1-2301420001
+- Screenshots: Various output captures# Operating-system-assignment-1
